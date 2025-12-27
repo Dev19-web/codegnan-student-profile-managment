@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Profile Page</title>
+  <link rel="stylesheet" href="E:\impwebsite.css">
+  <script defer src="E:\profilejsfile.js"></script>
+</head>
+
+<body>
+  <!-- Top header -->
+  <div class="card-container1">
+    <img class="image-codegnan-logo" src="E:\cropped-Codegnan-Destination-New-Logo-e1745992388557.png">
+    
+    
+  </div>
+
+  <!-- Side buttons -->
+  <div class="card">
+    <button  class="button1" style="background-color:white;color:black;"><b>Profile</b></button><br>
+    <button onclick="window.location.href='E:\\CoursesPage.html'" class="button1">Course</button><br>
+    <button onclick="window.location.href='E:\\ExamPage.html'" class="button1">Exam</button><br>
+	<button class = "button1" id="logoutBtn">logout</button>
+  </div>
+
+  <!-- Main profile content -->
+  <div style="display: flex; justify-content: center; align-items: center;">
+    <div class="card-container2">
+      <img src="C:\Users\ADMIN\OneDrive\Pictures\Saved Pictures\h.jpg" class="image">
+	  <h1 class="headingname">GUJJALA TIRUPATI DEV</h1>
+      <h1 class="profile-title">👤 Personal Information</h1>
+
+      <form id="studentForm">
+        <div class="form-grid">
+          <label>Student ID:</label><input type="text" id="studentId" readonly>
+          <label>Batch No:</label><input type="text" id="batchNo" readonly>
+          <label>Email ID:</label><input type="email" id="email" readonly>
+          <label>Age:</label><input type="number" id="age" readonly>
+          <label>Blood Group:</label><input type="text" id="bloodGroup" readonly>
+          <label>State:</label><input type="text" id="state" readonly>
+          <label>Phone:</label><input type="text" id="phone" readonly>
+          <label>Parent No:</label><input type="text" id="parentNo" readonly>
+          <label>Github:</label><input type="text" id="github" readonly>
+          <label>Skills:</label><input type="text" id="skills" readonly>
+          <label>College:</label><input type="text" id="college" readonly>
+          <label>Department:</label><input type="text" id="department" readonly>
+          <label>Qualification:</label><input type="text" id="qualification" readonly>
+          <label>10th Percentage:</label><input type="text" id="tenthPercent" readonly>
+          <label>12th Percentage:</label><input type="text" id="twelfthPercent" readonly>
+          <label>Passout Year:</label><input type="text" id="passoutYear" readonly>
+        </div>
+
+        <div class="btn-container">
+          <button type="button" id="editBtn">Edit</button>
+          <button type="button" id="saveBtn" disabled>Save</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</body>
+</html>
+s

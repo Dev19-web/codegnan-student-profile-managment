@@ -1,0 +1,55 @@
+
+.body {
+	background-image: url("bg.jpg");
+	background-size: 100% 100%;
+}
+
+.heading {
+	text-align: center;
+	color:white;
+	font-size: 25px;
+}
+
+.card-container1{
+	background-color:blue;
+	height: 200px;
+	border-radius: 20px;
+}
+
+.card-container2 {
+	background-color:red;
+	text-align: center;
+	height: 240px;
+	width:400px;
+	margin-left: 170px;
+	border-radius: 20px;
+}
+
+.card-container3 {
+	background-color:green;
+	text-align: center;
+	height: 240px;
+	width:400px;
+	padding:3px;
+	margin-left:650px;
+	margin-top:-250px;
+	border-radius: 20px;
+}
+
+.card-container4 {
+	background-color:olive;
+	text-align: center;
+	height: 240px;
+	width:400px;
+	border-radius: 20px;
+	margin-left: 650px;
+}
+
+.card-container5 {
+	background-color:olive;
+	text-align: center;
+	height: 240px;
+	width:400px;
+	border-radius: 20px;
+	margin-left: 650px;
+}

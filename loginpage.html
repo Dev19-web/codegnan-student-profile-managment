@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login / Sign Up</title>
+	<style>
+	* {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      display: flex;
+      justify-content: end;
+      align-items: center;
+      height: 100vh;
+      background-image: url("ChatGPT Image Nov 17, 2025, 10_19_39 PM.png");
+	  margin-right:180px;
+	  background-size: cover;
+	  background-size: 100% 100%;
+
+    }
+
+    .container {
+      background: #fff;
+      width: 350px;
+      border-radius: 15px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+      padding: 30px 25px;
+      text-align: center;
+      transition: all 0.3s ease;
+    }
+
+    h2 {
+      margin-bottom: 20px;
+      color: #333;
+    }
+
+    .input-box {
+      margin-bottom: 15px;
+      text-align: left;
+    }
+
+    .input-box label {
+      font-size: 14px;
+      color: #333;
+      display: block;
+      margin-bottom: 5px;
+    }
+
+    .input-box input {
+      width: 100%;
+      padding: 10px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      font-size: 14px;
+      outline: none;
+      transition: 0.3s;
+    }
+
+    .input-box input:focus {
+      border-color: #2575fc;
+    }
+
+    .btn {
+      width: 100%;
+      background: #2575fc;
+      border: none;
+      color: white;
+      padding: 10px;
+      border-radius: 8px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #1a5cd8;
+    }
+
+    .switch {
+      margin-top: 15px;
+      color: #555;
+      font-size: 14px;
+    }
+
+    .switch a {
+      color: #2575fc;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .switch a:hover {
+      text-decoration: underline;
+    }
+
+    .message {
+      margin-bottom: 10px;
+      font-size: 14px;
+      color: red;
+    }
+	
+	
+	</style>
+</head>
+
+
+<body class="background">
+  <div class="container" id="formContainer">
+    <form id="loginForm">
+      <h2>Login</h2>
+      <div class="message" id="loginMsg"></div>
+      <div class="input-box">
+        <label>Email</label>
+        <input type="email" id="loginEmail" placeholder="Enter your email" required>
+      </div>
+      <div class="input-box">
+        <label>Password</label>
+        <input type="password" id="loginPassword" placeholder="Enter your password" required>
+      </div>
+      <button type="submit" class="btn">Login</button>
+      <div class="switch">
+        Don’t have an account? <a href="#" id="showSignUp">Sign Up</a>
+      </div>
+    </form>
+
+    <form id="signupForm" style="display:none;">
+      <h2>Sign Up</h2>
+      <div class="message" id="signupMsg"></div>
+      <div class="input-box">
+        <label>Full Name</label>
+        <input type="text" id="signupName" placeholder="Enter your full name" required>
+      </div>
+      <div class="input-box">
+        <label>Email</label>
+        <input type="email" id="signupEmail" placeholder="Enter your email" required>
+      </div>
+      <div class="input-box">
+        <label>Password</label>
+        <input type="password" id="signupPassword" placeholder="Create password" required>
+      </div>
+      <button type="submit" class="btn">Sign Up</button>
+      <div class="switch">
+        Already have an account? <a href="#" id="showLogin">Login</a>
+      </div>
+    </form>
+  </div>
+  <script defer src="E:\profilejsfile.js"></script>
+  </body>
+  </html>
+  
+  

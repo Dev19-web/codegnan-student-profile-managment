@@ -1,0 +1,63 @@
+// Get elements
+const studentForm = document.getElementById("studentForm");
+const displayArea = document.getElementById("displayArea");
+const saveBtn = document.getElementById("saveBtn");
+const editBtn = document.getElementById("editBtn");
+
+// Input fields
+const studentId = document.getElementById("studentId");
+const batchNo = document.getElementById("batchNo");
+const emailId = document.getElementById("emailId");
+const age = document.getElementById("age");
+const bloodGroup = document.getElementById("bloodGroup");
+const state = document.getElementById("state");
+const phone = document.getElementById("phone");
+const parentNo = document.getElementById("parentNo");
+const github = document.getElementById("github");
+const skills = document.getElementById("skills");
+
+// Display spans
+const displayStudentId = document.getElementById("displayStudentId");
+const displayBatchNo = document.getElementById("displayBatchNo");
+const displayEmailId = document.getElementById("displayEmailId");
+const displayAge = document.getElementById("displayAge");
+const displayBloodGroup = document.getElementById("displayBloodGroup");
+const displayState = document.getElementById("displayState");
+const displayPhone = document.getElementById("displayPhone");
+const displayParentNo = document.getElementById("displayParentNo");
+const displayGithub = document.getElementById("displayGithub");
+const displaySkills = document.getElementById("displaySkills");
+
+// Save button
+saveBtn.addEventListener("click", () => {
+    displayStudentId.textContent = studentId.value;
+    displayBatchNo.textContent = batchNo.value;
+    displayEmailId.textContent = emailId.value;
+    displayAge.textContent = age.value;
+    displayBloodGroup.textContent = bloodGroup.value;
+    displayState.textContent = state.value;
+    displayPhone.textContent = phone.value;
+    displayParentNo.textContent = parentNo.value;
+    displayGithub.textContent = github.value;
+    displaySkills.textContent = skills.value;
+
+    studentForm.classList.add("hidden");
+    displayArea.classList.remove("hidden");
+});
+
+// Edit button
+editBtn.addEventListener("click", () => {
+    studentId.value = displayStudentId.textContent;
+    batchNo.value = displayBatchNo.textContent;
+    emailId.value = displayEmailId.textContent;
+    age.value = displayAge.textContent;
+    bloodGroup.value = displayBloodGroup.textContent;
+    state.value = displayState.textContent;
+    phone.value = displayPhone.textContent;
+    parentNo.value = displayParentNo.textContent;
+    github.value = displayGithub.textContent;
+    skills.value = displaySkills.textContent;
+
+    displayArea.classList.add("hidden");
+    studentForm.classList.remove("hidden");
+});

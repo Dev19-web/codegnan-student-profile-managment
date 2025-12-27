@@ -1,0 +1,199 @@
+.card{
+	background-color:blue;
+	height: 200px;
+	width:180px;
+	border-radius:20px;
+	margin-top:20px;
+	padding:10px;
+	margin-left:20px;
+	
+}
+.card-container1{
+background: linear-gradient(to right, #ffffff 0%, #c7d4ff 40%, #4c6fff 70%, #0000ff 100%);
+  height: 60px;
+  width: 1200px;
+  border-radius: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);	
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+}
+.image-codegnan-logo{
+	height:60px;
+	width:200px;
+}
+.button1{
+	background-color:blue;
+	height:40px;
+	width:150px;
+	color:white;
+	border-radius:100px;
+	margin:2px;	
+	border-width:0PX;
+}
+
+.card-container2{
+	background:#fff;
+	box-shadow: 0 5px 25px rgba(0,0,0,0.25);
+	height: 400px;
+	width:1050px;
+	border-radius:20px;
+	padding:10px;	
+	margin-top:-220px;
+	margin-left:250px; 
+	overflow:auto;
+	margin-right:50px;
+}
+
+.image{
+	height:100px;
+	width:100px;
+	margin-left:440px;
+	border-radius:100px;
+}
+
+.heading{
+	margin-left:380px;
+	font-size:20px;
+}
+
+.headingname{
+	justify-content:center;
+	display:flex;
+	text-align:center;
+}
+
+.card-container3{
+	background:#fff;
+	box-shadow: 0 5px 25px rgba(0, 0, 0, 0.25);
+	height:250px;
+	width:250px;
+	margin-left:250px;
+	border-radius:20px;
+	overflow:auto;
+	margin-top:220;
+}
+
+.button-container{
+	margin-left:30px;
+	background-color:blue;
+	color:white;
+	width:200px;
+	height:35px;
+	border-radius:20px;
+	margin-top:-6px;
+}
+
+.paragraph{
+	margin-left:110px;
+}
+
+.card-container4{
+	height:200px;
+	width:250px;
+	background-color:#fff;
+	box-shadow:0 4px 25px rgba(0, 0, 0, 0.25);;
+	border-radius:20px;
+}
+
+.button3{
+	margin-left:30px;
+	background-color:blue;
+	margin-top:30px;
+	width:200px;
+	height:35px;
+	border-radius:20px;
+	margin-top:-6px;
+	color:white;
+}
+
+.heading{
+	background-color:blue;
+	height:40px;
+	width:250px;
+	color:white;
+	border-top-right-radius:20px;
+	border-top-left-radius:20px;
+	margin-left:0px;
+	text-align:center;
+}
+
+ .active {
+      background-color: #cce5ff;
+      font-weight: bold;
+      color: #003366;
+    }
+	
+/* --- Enhanced look only, no functional change --- */
+
+.profile-title {
+  color: #0026ff;
+  font-size: 24px;
+  text-align: left;
+  margin-top: 10px;
+  margin-bottom: 25px;
+  font-weight: bold;
+  border-bottom: 2px solid #0026ff;
+  padding-bottom: 6px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 180px 1fr;
+  row-gap: 12px;
+  column-gap: 25px;
+  margin-left: 50px;
+  
+}
+
+.form-grid label {
+  font-weight: 600;
+  color: #000;
+  font-size: 15px;
+}
+
+.form-grid input {
+  width: 85%;
+  height: 32px;
+  padding: 5px 10px;
+  border-radius: 8px;
+  border: 1px solid #999;
+  font-size: 14px;
+  background-color: #f9f9ff;
+}
+
+.form-grid input[readonly] {
+	width: 250px; 
+  background-color: #eef2ff;
+  color: #333;
+  cursor: not-allowed;
+}
+
+.btn-container {
+  text-align: center;
+  margin-top: 30px;
+}
+
+#editBtn, #saveBtn {
+  background-color: #0026ff;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  padding: 10px 25px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#editBtn:hover, #saveBtn:hover {
+  background-color: #0011cc;
+}
+
+
+
+
+

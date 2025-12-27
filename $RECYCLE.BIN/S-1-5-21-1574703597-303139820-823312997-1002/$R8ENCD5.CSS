@@ -1,0 +1,23 @@
+.card{
+	background-color:black;
+	height:200px;
+	width:200px;
+}
+
+.button{
+	height:50px;
+	width:100px;
+	margin-left:50px;
+	margin-top:60px;
+}
+
+.button1:hover {
+  background-color: lightgray;
+}
+
+.button1.active {
+  background-color: blue;
+  color: white;
+  border: 2px solid navy;
+  font-weight: bold;
+}
